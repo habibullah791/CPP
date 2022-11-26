@@ -1,7 +1,16 @@
 {
-    "files.associations": {
-        "*.ejs": "html",
-        "*.cpp": "cpp",
-        "ostream": "cpp"
-    }
+  "files.associations": {
+    "*.ejs": "html",
+    "*.cpp": "cpp",
+    "ostream": "cpp"
+  },
+  "task.allowAutomaticTasks": true,
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
 }
